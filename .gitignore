@@ -1,0 +1,15 @@
+# 构建产物
+build/
+*.app/
+
+# 本地签名材料（绝不要提交）
+signing/
+*.keychain-db
+keychain.pw
+*.p12
+*.pem
+
+# 系统 / 编辑器
+.DS_Store
+*.log
+.swiftpm/
